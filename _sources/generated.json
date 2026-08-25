@@ -1,0 +1,44 @@
+{
+    "done": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "done",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "franciscolourenco",
+            "repo": "done",
+            "rev": "1.21.1",
+            "sha256": "sha256-GZ1ZpcaEfbcex6XvxOFJDJqoD9C5out0W4bkkn768r0=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "1.21.1"
+    },
+    "fzf.fish": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "fzf.fish",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "PatrickF1",
+            "repo": "fzf.fish",
+            "rev": "v11.0",
+            "sha256": "sha256-H7HgYT+okuVXo2SinrSs+hxAKCn4Q4su7oMbebKd/7s=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v11.0"
+    }
+}

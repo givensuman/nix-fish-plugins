@@ -1,0 +1,7 @@
+["fzf.fish"]
+src.github = "PatrickF1/fzf.fish"
+fetch.github = "PatrickF1/fzf.fish"
+
+[done]
+src.github = "franciscolourenco/done"
+fetch.github = "franciscolourenco/done"
