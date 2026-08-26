@@ -16,7 +16,7 @@
     in
     {
       overlays.default = final: prev: {
-        myFishPlugins =
+        fish-plugins =
           let
             sources = final.callPackage ./_sources/generated.nix { };
             replaceDot = final.lib.replaceStrings [ "." ] [ "-" ];
@@ -39,8 +39,29 @@
             overlays = [ self.overlays.default ];
           };
         in
-        pkgs.lib.filterAttrs (name: value: builtins.elem name [ "override" "overrideDerivation" "passthru" ] == false && pkgs.lib.isDerivation value) pkgs.myFishPlugins
+        pkgs.lib.filterAttrs (name: value: builtins.elem name [ "override" "overrideDerivation" "passthru" ] == false && pkgs.lib.isDerivation value) pkgs.fish-plugins
       );
+
+      nixosModules.default =
+        { config, pkgs, lib, ... }:
+        let
+          cfg = config.programs.fish-plugins;
+        in
+        {
+          options.programs.fish-plugins = {
+            enable = lib.mkEnableOption "Enable fish plugins from nix-fish-plugins";
+            plugins = lib.mkOption {
+              type = lib.types.listOf lib.types.package;
+              default = [ ];
+              description = "List of fish plugins to enable from nix-fish-plugins";
+            };
+          };
+
+          config = lib.mkIf cfg.enable {
+            nixpkgs.overlays = [ self.overlays.default ];
+            programs.fish.plugins = cfg.plugins;
+          };
+        };
 
       devShells = forAllSystems (
         system:
