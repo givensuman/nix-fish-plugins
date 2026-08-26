@@ -1,14 +1,17 @@
 # nix-fish-plugins
 
-Fish shell plugins packaged as a Nix flake with automatic version pinning via [nvfetcher](https://github.com/berberman/nvfetcher).
+A Nix flake deriving some plugins for the Fish shell.
 
-## Quick Start
+I wasn't happy with the plugins available in the official repositories. I've also written a lot of [Fish plugins](https://github.com/givensuman?tab=repositories&q=fish-&type&language&sort)
+and didn't want to import a flake for each one in my NixOS configuration.
+
+## Installation
 
 Add this flake as an input to your Nix configuration:
 
 ```nix
 {
-  inputs.fish-plugins.url = "github:youruser/nix-fish-plugins";
+  inputs.fish-plugins.url = "github:givensuman/nix-fish-plugins";
 
   outputs = { self, nixpkgs, fish-plugins }: {
     nixosConfigurations.myhost = nixpkgs.lib.nixosSystem {
@@ -24,51 +27,10 @@ Add this flake as an input to your Nix configuration:
 }
 ```
 
-## Available Plugins
-
-| Attribute | Source | Description |
-|-----------|--------|-------------|
-| `fzf-fish` | [PatrickF1/fzf.fish](https://github.com/PatrickF1/fzf.fish) | fzf integration for fish |
-| `done` | [franciscolourenco/done](https://github.com/franciscolourenco/done) | Notification for long-running commands |
-
-## Adding a Plugin
-
-Edit `nvfetcher.toml` and add a new entry:
-
-```toml
-["my.plugin"]
-src.github = "owner/repo"
-fetch.github = "owner/repo"
-# Optional: branch = "main"
-```
-
-Then run:
-
-```bash
-nix develop
-nvfetcher
-```
-
-This updates `nvfetcher.toml` and regenerates `_sources/generated.nix`.
-
-## Updating Plugins
-
-```bash
-nix develop
-nvfetcher          # Update all plugins
-nvfetcher done     # Update a single plugin
-nvfetcher fetch    # Download sources for offline builds
-```
-
-## Using the Overlay
+## Usage
 
 The flake exposes `overlays.default` which provides `myFishPlugins.<name>` for each plugin. Dots in TOML keys become dashes in attribute names (e.g., `my.plugin` → `myFishPlugins.my-plugin`).
 
-## Building Plugins Directly
+## License
 
-You can also build plugins directly without the overlay:
-
-```bash
-nix build .#fzf-fish
-nix build .#done
-```
+[MIT](./LICENSE)
