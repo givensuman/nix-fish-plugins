@@ -1,3 +1,5 @@
+![nix-fish-plugins logo](./assets/logo.png)
+
 # nix-fish-plugins
 
 A Nix flake deriving some plugins for the Fish shell.
