@@ -1,33 +1,53 @@
 name: CI
 
 on:
+  push:
+    branches: [main]
+  pull_request:
   schedule:
-    - cron: "0 9 * * 1" # every Monday at 9AM
+    - cron: "0 9 * * 1" # every Monday at 9AM UTC
   workflow_dispatch: # allow manual trigger
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  update:
+  check:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: DeterminateSystems/nix-installer-action@3138316df39ed29be04236d7ffc686fa525866aa # v23
 
-      - uses: DeterminateSystems/nix-installer-action@main
-      - uses: DeterminateSystems/magic-nix-cache-action@main
+      - name: Check flake
+        run: nix flake check --print-build-logs
 
-      - name: Run nvfetcher
-        run: nix develop --command nvfetcher fetch
+  update:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: DeterminateSystems/nix-installer-action@3138316df39ed29be04236d7ffc686fa525866aa # v23
+
+      - name: Update nixpkgs
+        run: nix flake update
+
+      - name: Update plugin sources
+        run: nix run --inputs-from . nixpkgs#nvfetcher
+
+      - name: Check flake
+        run: nix flake check --print-build-logs
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add _sources/generated.nix _sources/generated.json
+          git add flake.lock _sources
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore: update plugin sources"
+            git commit -m "chore: update flake inputs and plugin sources"
             git push
           fi

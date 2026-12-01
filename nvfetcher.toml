@@ -1,7 +1,47 @@
-["fzf.fish"]
-src.github = "PatrickF1/fzf.fish"
-fetch.github = "PatrickF1/fzf.fish"
+[fish-archive]
+src.git = "https://github.com/givensuman/fish-archive"
+fetch.github = "givensuman/fish-archive"
 
-[done]
-src.github = "franciscolourenco/done"
-fetch.github = "franciscolourenco/done"
+[fish-autovenv]
+src.git = "https://github.com/givensuman/fish-autovenv"
+fetch.github = "givensuman/fish-autovenv"
+
+[fish-bat]
+src.git = "https://github.com/givensuman/fish-bat"
+fetch.github = "givensuman/fish-bat"
+
+[fish-brew]
+src.git = "https://github.com/givensuman/fish-brew"
+fetch.github = "givensuman/fish-brew"
+
+[fish-cdutils]
+src.git = "https://github.com/givensuman/fish-cdutils"
+fetch.github = "givensuman/fish-cdutils"
+
+[fish-copyutils]
+src.git = "https://github.com/givensuman/fish-copyutils"
+fetch.github = "givensuman/fish-copyutils"
+
+[fish-eza]
+src.git = "https://github.com/givensuman/fish-eza"
+fetch.github = "givensuman/fish-eza"
+
+[fish-fd]
+src.git = "https://github.com/givensuman/fish-fd"
+fetch.github = "givensuman/fish-fd"
+
+[fish-flake]
+src.git = "https://github.com/givensuman/fish-flake"
+fetch.github = "givensuman/fish-flake"
+
+[fish-peek]
+src.git = "https://github.com/givensuman/fish-peek"
+fetch.github = "givensuman/fish-peek"
+
+[fish-ripgrep]
+src.git = "https://github.com/givensuman/fish-ripgrep"
+fetch.github = "givensuman/fish-ripgrep"
+
+[fish-zoxide]
+src.git = "https://github.com/givensuman/fish-zoxide"
+fetch.github = "givensuman/fish-zoxide"

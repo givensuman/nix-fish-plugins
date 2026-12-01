@@ -1,8 +1,9 @@
 build PLUGIN:
-  nix build .#{{ PLUGIN }}
+    nix build .#{{ PLUGIN }}
 
+check:
+    nix flake check --print-build-logs
+
+# Update every plugin, or only the one named.
 update PLUGIN="":
-  nvfetcher {{ PLUGIN }}
-
-download:
-  nvfetcher fetch
+    nvfetcher {{ if PLUGIN == "" { "" } else { "-f '^" + PLUGIN + "$'" } }}

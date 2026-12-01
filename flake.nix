@@ -6,62 +6,102 @@
   outputs =
     { self, nixpkgs }:
     let
+      inherit (nixpkgs) lib;
+
       systems = [
         "x86_64-linux"
         "aarch64-linux"
         "aarch64-darwin"
-        "x86_64-darwin"
       ];
-      forAllSystems = nixpkgs.lib.genAttrs systems;
+      forAllSystems = lib.genAttrs systems;
+
+      pkgsFor =
+        system:
+        import nixpkgs {
+          inherit system;
+          overlays = [ self.overlays.default ];
+        };
+
+      # Options shared by the NixOS and Home Manager modules.
+      pluginOptions = {
+        enable = lib.mkEnableOption "fish plugins from nix-fish-plugins";
+        plugins = lib.mkOption {
+          type = lib.types.listOf lib.types.package;
+          default = [ ];
+          description = "List of fish plugin packages to install.";
+        };
+      };
     in
     {
-      overlays.default = final: prev: {
+      overlays.default = final: _prev: {
         fish-plugins =
           let
-            sources = final.callPackage ./_sources/generated.nix { };
-            replaceDot = final.lib.replaceStrings [ "." ] [ "-" ];
-          in
-          final.lib.mapAttrs' (name: source: {
-            name = replaceDot name;
-            value = final.fishPlugins.buildFishPlugin {
-              pname = source.pname or name;
-              inherit (source) version;
-              inherit (source) src;
+            # Not callPackage: it would add override and overrideDerivation
+            # to the set, and those are not plugins.
+            sources = import ./_sources/generated.nix {
+              inherit (final)
+                fetchgit
+                fetchurl
+                fetchFromGitHub
+                dockerTools
+                ;
             };
-          }) sources;
+          in
+          lib.mapAttrs' (
+            name: source:
+            lib.nameValuePair (lib.replaceStrings [ "." ] [ "-" ] name) (
+              final.fishPlugins.buildFishPlugin {
+                inherit (source) pname src;
+                # Sources that track commits have a date, which reads better than a hash.
+                version = if source ? date then "unstable-${source.date}" else source.version;
+              }
+            )
+          ) sources;
       };
 
-      packages = forAllSystems (
-        system:
-        let
-          pkgs = import nixpkgs {
-            inherit system;
-            overlays = [ self.overlays.default ];
-          };
-        in
-        pkgs.lib.filterAttrs (name: value: builtins.elem name [ "override" "overrideDerivation" "passthru" ] == false && pkgs.lib.isDerivation value) pkgs.fish-plugins
-      );
+      packages = forAllSystems (system: (pkgsFor system).fish-plugins);
 
       nixosModules.default =
-        { config, pkgs, lib, ... }:
+        { config, ... }:
         let
           cfg = config.programs.fish-plugins;
         in
         {
-          options.programs.fish-plugins = {
-            enable = lib.mkEnableOption "Enable fish plugins from nix-fish-plugins";
-            plugins = lib.mkOption {
-              type = lib.types.listOf lib.types.package;
-              default = [ ];
-              description = "List of fish plugins to enable from nix-fish-plugins";
-            };
-          };
+          options.programs.fish-plugins = pluginOptions;
 
           config = lib.mkIf cfg.enable {
             nixpkgs.overlays = [ self.overlays.default ];
-            programs.fish.plugins = cfg.plugins;
+            # NixOS fish picks up the vendor directories of system packages.
+            environment.systemPackages = cfg.plugins;
           };
         };
+
+      # This module does not add the overlay, because Home Manager cannot set
+      # nixpkgs.overlays when it uses the system's packages (useGlobalPkgs).
+      homeModules.default =
+        { config, ... }:
+        let
+          cfg = config.programs.fish-plugins;
+        in
+        {
+          options.programs.fish-plugins = pluginOptions;
+
+          config = lib.mkIf cfg.enable {
+            # Home Manager expects the unbuilt plugin source, not the package.
+            programs.fish.plugins = map (plugin: {
+              name = plugin.pname;
+              inherit (plugin) src;
+            }) cfg.plugins;
+          };
+        };
+
+      checks = forAllSystems (
+        system:
+        import ./checks.nix {
+          inherit self nixpkgs;
+          pkgs = pkgsFor system;
+        }
+      );
 
       devShells = forAllSystems (
         system:

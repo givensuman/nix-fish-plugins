@@ -1,0 +1,254 @@
+{
+    "fish-archive": {
+        "cargoLock": null,
+        "date": "2026-04-02",
+        "extract": null,
+        "name": "fish-archive",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-archive",
+            "rev": "d834b8dd28134e234e136e414d2444649fa88208",
+            "sha256": "sha256-h35kzfUkBTvALva2MDFxthQGY8HW5BsF/DEp3Kj/OfM=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "d834b8dd28134e234e136e414d2444649fa88208"
+    },
+    "fish-autovenv": {
+        "cargoLock": null,
+        "date": "2026-02-06",
+        "extract": null,
+        "name": "fish-autovenv",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-autovenv",
+            "rev": "d09ac1c3b32be39a3ca3210cfda7b63f5707d94b",
+            "sha256": "sha256-+cIN0T5QQyseGuf6UBxEFtrkYGrpBu31FN1o90HdyuA=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "d09ac1c3b32be39a3ca3210cfda7b63f5707d94b"
+    },
+    "fish-bat": {
+        "cargoLock": null,
+        "date": "2026-02-06",
+        "extract": null,
+        "name": "fish-bat",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-bat",
+            "rev": "92f5043df1aa80ec9159768f74af5218e3d4699a",
+            "sha256": "sha256-xwOOWSzWBNShNTMEJhONw6IGMpnlNT64PjBBuVkWncc=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "92f5043df1aa80ec9159768f74af5218e3d4699a"
+    },
+    "fish-brew": {
+        "cargoLock": null,
+        "date": "2026-02-06",
+        "extract": null,
+        "name": "fish-brew",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-brew",
+            "rev": "432ae484583ed39fcfea364dd1a304ea4d5e14dc",
+            "sha256": "sha256-/fN43DwVG7Gb4PzsNgyHdn0Yz+hM2tRC+f7eZzq2RdE=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "432ae484583ed39fcfea364dd1a304ea4d5e14dc"
+    },
+    "fish-cdutils": {
+        "cargoLock": null,
+        "date": "2026-04-17",
+        "extract": null,
+        "name": "fish-cdutils",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-cdutils",
+            "rev": "445a61ae732410c3a80e7eeefafee7c76b67e586",
+            "sha256": "sha256-DIHXvuJSo0vKPMmF6G22DrKbat06AeKEmlFPqHPXN0o=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "445a61ae732410c3a80e7eeefafee7c76b67e586"
+    },
+    "fish-copyutils": {
+        "cargoLock": null,
+        "date": "2026-04-26",
+        "extract": null,
+        "name": "fish-copyutils",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-copyutils",
+            "rev": "064db38082dc282a4993afbb5f26351fcad4f30e",
+            "sha256": "sha256-9ImlYINgUwRGxiLQpWwm7t6HqHZRi39w139C6XN3kZU=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "064db38082dc282a4993afbb5f26351fcad4f30e"
+    },
+    "fish-eza": {
+        "cargoLock": null,
+        "date": "2026-02-06",
+        "extract": null,
+        "name": "fish-eza",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-eza",
+            "rev": "fb2d8c70e6d894d3b55259e4c4e659a4850581b0",
+            "sha256": "sha256-cFUHMSEMxq/XSeKOLCUArgM9ogY6NqrPmhxaHn5bbQs=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "fb2d8c70e6d894d3b55259e4c4e659a4850581b0"
+    },
+    "fish-fd": {
+        "cargoLock": null,
+        "date": "2026-02-06",
+        "extract": null,
+        "name": "fish-fd",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-fd",
+            "rev": "3d3310e649f8c1fe906835c0fc3373f79df65271",
+            "sha256": "sha256-AFOhL2uLP2GQhSgzRa39Iz/Ze3CrZJ6M+RVDOusO054=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "3d3310e649f8c1fe906835c0fc3373f79df65271"
+    },
+    "fish-flake": {
+        "cargoLock": null,
+        "date": "2026-11-17",
+        "extract": null,
+        "name": "fish-flake",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-flake",
+            "rev": "1eeaee126c46f8e8b0aedbfec71f5f4eeca3c10d",
+            "sha256": "sha256-ak2LCC4LfKdXGL1Ndi1WMyYo1ZDY382BLunGwfEn6e4=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "1eeaee126c46f8e8b0aedbfec71f5f4eeca3c10d"
+    },
+    "fish-peek": {
+        "cargoLock": null,
+        "date": "2026-04-17",
+        "extract": null,
+        "name": "fish-peek",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-peek",
+            "rev": "6257a26ef2c49a2713b4e2e2c4f981d782531a15",
+            "sha256": "sha256-gQa5YTAylWmQGy40bdmEo4nyN6/exi4yeVsNq41LAjo=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "6257a26ef2c49a2713b4e2e2c4f981d782531a15"
+    },
+    "fish-ripgrep": {
+        "cargoLock": null,
+        "date": "2026-02-06",
+        "extract": null,
+        "name": "fish-ripgrep",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-ripgrep",
+            "rev": "bdf9d60021ea3bd76a5dd16176514e08818fd101",
+            "sha256": "sha256-s2QpX8wqMMK1VbNJAxjIvZi3NQzg5H3uppLPJfUYVnk=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "bdf9d60021ea3bd76a5dd16176514e08818fd101"
+    },
+    "fish-zoxide": {
+        "cargoLock": null,
+        "date": "2026-02-06",
+        "extract": null,
+        "name": "fish-zoxide",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "fish-zoxide",
+            "rev": "5adf910d22af8d35f85dc16234ce78b48e7676f1",
+            "sha256": "sha256-yGi4qs2XFm8SDy3YuvIR6AwQqusKz2r8/QRpv+fWCVs=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "5adf910d22af8d35f85dc16234ce78b48e7676f1"
+    }
+}
