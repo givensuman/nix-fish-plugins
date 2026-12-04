@@ -1,5 +1,5 @@
 {
-  description = "a Nix flake deriving some plugins for the Fish shell";
+  description = "A Nix flake that packages some plugins for the Fish shell";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 

@@ -14,16 +14,45 @@ let
     inherit plugins;
   };
 
+  # One command to run after loading each plugin. A new plugin needs an entry.
+  probes = {
+    fish-archive = "touch file; and compress file; and test -f file.tar.gz";
+    fish-autovenv = "_fish_autovenv_auto";
+    fish-bat = "cat /dev/null";
+    fish-brew = "bl";
+    fish-cdutils = "mkcd sub; and recd; and cdup";
+    fish-copyutils = "function fish_clipboard_paste; echo text; end; pastefile pasted; and test -f pasted";
+    fish-eza = "ll";
+    fish-fd = "fdf";
+    fish-flake = "flake no-such-command; test $status -eq 1";
+    fish-peek = "peek .";
+    fish-ripgrep = "echo text | grep text";
+    fish-zoxide = "mkdir -p dest; and cd dest; and rcd ..";
+  };
+
+  # brew is not packaged for Nix, so this stands in for it.
+  brew = pkgs.writeShellScriptBin "brew" ''
+    [ "$1" = shellenv ] || echo "brew $*"
+  '';
+
+  # Nix itself is not available inside a build.
+  nix = pkgs.writeShellScriptBin "nix" ''
+    echo "nix $*"
+  '';
+
   # Load every plugin the way an installed system would: from the vendor
-  # directories of one merged profile. Any error output fails the check.
+  # directories of one merged profile. Each must load in an interactive shell
+  # with a zero exit status and no error output, and its command must work.
   load =
     pkgs.runCommand "fish-plugins-load"
       {
         nativeBuildInputs = with pkgs; [
           bat
+          brew
           eza
           fd
           fish
+          nix
           ripgrep
           zoxide
         ];
@@ -37,17 +66,32 @@ let
         for file in $profile/share/fish/vendor_*.d/*.fish; do
           fish --no-execute "$file"
         done
-        for file in $profile/share/fish/vendor_conf.d/*.fish; do
-          echo "loading $file"
-          # The exit status is ignored: plugins return 1 when a tool such as
-          # brew is unavailable.
-          fish --no-config -c 'set -p fish_function_path $argv[1]; source $argv[2]' \
-            $profile/share/fish/vendor_functions.d "$file" 2>stderr || true
-          if test -s stderr; then
-            cat stderr
+
+        run() {
+          echo "loading $1"
+          mkdir "work-$1"
+          if ! (cd "work-$1" && fish --no-config --interactive -c '
+              set -p fish_function_path $argv[1]
+              source $argv[2]; or exit
+              eval $argv[3] >/dev/null' \
+              $profile/share/fish/vendor_functions.d \
+              "$profile/share/fish/vendor_conf.d/$1.fish" "$2" 2>stderr) ||
+              test -s "work-$1/stderr"; then
+            cat "work-$1/stderr"
             exit 1
           fi
-        done
+        }
+
+        ${lib.concatMapStringsSep "\n" (
+          plugin:
+          let
+            name = lib.getName plugin;
+            # buildFishPlugin may prefix the package name
+            key = lib.removePrefix "fishplugin-" name;
+          in
+          "run ${key} ${lib.escapeShellArg probes.${key}}"
+        ) plugins}
+
         touch $out
       '';
 
