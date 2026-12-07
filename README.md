@@ -79,13 +79,6 @@ The module passes the plugins to `programs.fish.plugins`. It does not add the ov
 | `fish-ripgrep` | [givensuman/fish-ripgrep](https://github.com/givensuman/fish-ripgrep) |
 | `fish-zoxide` | [givensuman/fish-zoxide](https://github.com/givensuman/fish-zoxide) |
 
-## Development
-
-`just check` builds every plugin, loads each one in Fish, runs one of its commands, and tests both modules. The repository maintains itself: CI regenerates the plugin sources on every push to `main`, and also updates nixpkgs every week and on manual runs. It commits the result only if the checks pass. To pick up a plugin change right away, run `gh workflow run ci.yml`. `just update` does the same regeneration locally. Pull before pushing, since CI commits to `main`.
-
-## Requirements
-
-Requires Nix with flakes enabled.
 
 ## License
 

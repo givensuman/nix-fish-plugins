@@ -1,4 +1,3 @@
-# Checks run by `nix flake check`: every plugin builds, and both modules work.
 {
   self,
   nixpkgs,
