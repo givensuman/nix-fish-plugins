@@ -1,7 +1,7 @@
 {
     "fish-archive": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-archive",
         "passthru": null,
@@ -13,16 +13,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-archive",
-            "rev": "c5a8a126d75d9bdef8f213f6c36f8d66e34e2484",
-            "sha256": "sha256-lxeq7B61mviMLJUvTmkvzQ7wr0pWc1NFe7cDvRQ8gFc=",
+            "rev": "f705c7e89a7f8afb58b4b318b61e4f9c515c4f41",
+            "sha256": "sha256-GcptKDM9QyVVc27Gvx+kMtdtBS5R4Q8KJnjcUm55hU8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "c5a8a126d75d9bdef8f213f6c36f8d66e34e2484"
+        "version": "f705c7e89a7f8afb58b4b318b61e4f9c515c4f41"
     },
     "fish-autovenv": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-autovenv",
         "passthru": null,
@@ -34,16 +34,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-autovenv",
-            "rev": "cd757ef4098df97f5f60f2faedc5e2c2657cd386",
-            "sha256": "sha256-f0Ay3/ai25yHRP12Fsx1J89doRygJDZyiS1pXKsSyMk=",
+            "rev": "f3a51bb24095217ddebe738c36a70fddaf67167d",
+            "sha256": "sha256-Fpb6n4czRQE5VTdSYSsBTpF8/EHYYvY/Uq+YeBd9mcM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "cd757ef4098df97f5f60f2faedc5e2c2657cd386"
+        "version": "f3a51bb24095217ddebe738c36a70fddaf67167d"
     },
     "fish-bat": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-bat",
         "passthru": null,
@@ -55,16 +55,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-bat",
-            "rev": "2eea7b61ff07eab06173d4aebd452897ad5d7839",
-            "sha256": "sha256-QXQJbaKx0znBlGGBnZV+ugih3G/vxkqOvp6SNjrmkoc=",
+            "rev": "ad036e3b022afee47538709f52892312b8ea4cd2",
+            "sha256": "sha256-pZKAD/PYQZUJlBSgc79V4lGuujSdezMiOX3PSlNTH3A=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "2eea7b61ff07eab06173d4aebd452897ad5d7839"
+        "version": "ad036e3b022afee47538709f52892312b8ea4cd2"
     },
     "fish-brew": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-brew",
         "passthru": null,
@@ -76,16 +76,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-brew",
-            "rev": "bb3cce2061d4ba678f07f5b186843561451b4fef",
-            "sha256": "sha256-GMmHhc6JjCD4N5POM82Zy7eU5G3RnS/jFslvagETflk=",
+            "rev": "74544e92c7272cef07ae3510c6fb53cdeab3b779",
+            "sha256": "sha256-ggayPqCAtPRLY03wjAJBK4Q5z9zxtXUxCe9gA1ar5ZI=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "bb3cce2061d4ba678f07f5b186843561451b4fef"
+        "version": "74544e92c7272cef07ae3510c6fb53cdeab3b779"
     },
     "fish-cdutils": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-cdutils",
         "passthru": null,
@@ -97,16 +97,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-cdutils",
-            "rev": "d5693076ffd449e7b3006b8fb74ccebcf059741d",
-            "sha256": "sha256-ttcWm0eBBq4OCRvUo4X4xHDXkOacNAz2hvGds4X9X24=",
+            "rev": "c1ce7a8425ea7f7d5cd20e86866cef4363c8eaca",
+            "sha256": "sha256-MinDgrwbt2Dx4sqlRVAjeCyzo4ubeColLL5XV02LJ/o=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "d5693076ffd449e7b3006b8fb74ccebcf059741d"
+        "version": "c1ce7a8425ea7f7d5cd20e86866cef4363c8eaca"
     },
     "fish-copyutils": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-copyutils",
         "passthru": null,
@@ -118,16 +118,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-copyutils",
-            "rev": "17f2e7ffeb6cfb2276bb5bf11b9570bf1ea7f012",
-            "sha256": "sha256-QZtCHCSXdrlGLRfCG4YnmqVKvRVJ3zsLkG2BP5C5h1Y=",
+            "rev": "d75edad1e1fa60badeecb50d5830631ef1083ebb",
+            "sha256": "sha256-Jv8hY2Dm+j9eQ8WgFlreBAdAG1V/z76l4IfNO9Ys8HY=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "17f2e7ffeb6cfb2276bb5bf11b9570bf1ea7f012"
+        "version": "d75edad1e1fa60badeecb50d5830631ef1083ebb"
     },
     "fish-eza": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-eza",
         "passthru": null,
@@ -139,16 +139,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-eza",
-            "rev": "6435f526ee27d44c3afaec1c98f018f451e337c4",
-            "sha256": "sha256-vOjSeNzN71T4senuHxM3K/gla/xBR6E5HVF4i59EF9k=",
+            "rev": "c813cd3efce277bdb39e61beaf9b8a63de031eb1",
+            "sha256": "sha256-dMAAd7ybu0loSkTT210OmTDYiAjBcA3l3DkYys8fmjk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "6435f526ee27d44c3afaec1c98f018f451e337c4"
+        "version": "c813cd3efce277bdb39e61beaf9b8a63de031eb1"
     },
     "fish-fd": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-fd",
         "passthru": null,
@@ -160,16 +160,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-fd",
-            "rev": "3499a740ff240c9e7737c178c9836f18e181e5d0",
-            "sha256": "sha256-FUcW7tPAJIdryhkvvEduzVLEvBmPpPN0I83nNwESiMA=",
+            "rev": "ed0e7475a7116b8c3370ecca32a47c53dca74d9e",
+            "sha256": "sha256-CD9vd7zNtJgCUxeE+KbiujEPHWJYDOSRUdAhBswzuuk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "3499a740ff240c9e7737c178c9836f18e181e5d0"
+        "version": "ed0e7475a7116b8c3370ecca32a47c53dca74d9e"
     },
     "fish-flake": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-flake",
         "passthru": null,
@@ -181,16 +181,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-flake",
-            "rev": "cc6dee0bb014cda3064b899e8fc5c271c1b89a61",
-            "sha256": "sha256-6YyHvFu356ZbC5Pir/VwttrN9jQoPdSFiteleOAG/0E=",
+            "rev": "57282dd2f4b56839a07933dc1216d28b32dcc01f",
+            "sha256": "sha256-SKl8GGueps9nSK/QTM9CRPkiiTOYu0bqrVnPuQESlIg=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "cc6dee0bb014cda3064b899e8fc5c271c1b89a61"
+        "version": "57282dd2f4b56839a07933dc1216d28b32dcc01f"
     },
     "fish-peek": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-peek",
         "passthru": null,
@@ -202,16 +202,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-peek",
-            "rev": "d79aab971a80c25a1afbcecef78ee5e2370c0bff",
-            "sha256": "sha256-wqhpaSDiOzDD6rlsiihXkVIGAm54U7U75QbceqpSVOg=",
+            "rev": "e5aa714d27787913d1058b0f928c7efdc472dd07",
+            "sha256": "sha256-W00DNTmVfCifhYv9qm5NYQVmUOAYW7osIXaK89NDgR0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "d79aab971a80c25a1afbcecef78ee5e2370c0bff"
+        "version": "e5aa714d27787913d1058b0f928c7efdc472dd07"
     },
     "fish-ripgrep": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-ripgrep",
         "passthru": null,
@@ -223,16 +223,16 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-ripgrep",
-            "rev": "2ef34db88f46688695c7a1d2381aeeafcac3d3e4",
-            "sha256": "sha256-FXbcckeg4T2L0JZ3tXdKq1j1OIWoYA72YUi3r1NQby8=",
+            "rev": "693ac166c7376a83090286a8667c8ec5da3df98e",
+            "sha256": "sha256-fpjDGz2QGflUy/83JyxomK5tkEyUyL1/CykyQc3WfMc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "2ef34db88f46688695c7a1d2381aeeafcac3d3e4"
+        "version": "693ac166c7376a83090286a8667c8ec5da3df98e"
     },
     "fish-zoxide": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-24",
         "extract": null,
         "name": "fish-zoxide",
         "passthru": null,
@@ -244,11 +244,11 @@
             "name": null,
             "owner": "givensuman",
             "repo": "fish-zoxide",
-            "rev": "b24307385ddcde1221d14f9f59f4bb7e5a5099d8",
-            "sha256": "sha256-HkfeL4Uys7d0xDFCAnuocVSZ5S72EYwdEFv7dL33Nus=",
+            "rev": "622124f1904e6569f6c9a27203486cf149a6ee09",
+            "sha256": "sha256-cxkKCMAM9XWGp6gDbeJ5cm8maJrHzeGWP621o0mTdlE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "b24307385ddcde1221d14f9f59f4bb7e5a5099d8"
+        "version": "622124f1904e6569f6c9a27203486cf149a6ee09"
     }
 }

@@ -8,146 +8,146 @@
 {
   fish-archive = {
     pname = "fish-archive";
-    version = "c5a8a126d75d9bdef8f213f6c36f8d66e34e2484";
+    version = "f705c7e89a7f8afb58b4b318b61e4f9c515c4f41";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-archive";
-      rev = "c5a8a126d75d9bdef8f213f6c36f8d66e34e2484";
+      rev = "f705c7e89a7f8afb58b4b318b61e4f9c515c4f41";
       fetchSubmodules = false;
-      sha256 = "sha256-lxeq7B61mviMLJUvTmkvzQ7wr0pWc1NFe7cDvRQ8gFc=";
+      sha256 = "sha256-GcptKDM9QyVVc27Gvx+kMtdtBS5R4Q8KJnjcUm55hU8=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-autovenv = {
     pname = "fish-autovenv";
-    version = "cd757ef4098df97f5f60f2faedc5e2c2657cd386";
+    version = "f3a51bb24095217ddebe738c36a70fddaf67167d";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-autovenv";
-      rev = "cd757ef4098df97f5f60f2faedc5e2c2657cd386";
+      rev = "f3a51bb24095217ddebe738c36a70fddaf67167d";
       fetchSubmodules = false;
-      sha256 = "sha256-f0Ay3/ai25yHRP12Fsx1J89doRygJDZyiS1pXKsSyMk=";
+      sha256 = "sha256-Fpb6n4czRQE5VTdSYSsBTpF8/EHYYvY/Uq+YeBd9mcM=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-bat = {
     pname = "fish-bat";
-    version = "2eea7b61ff07eab06173d4aebd452897ad5d7839";
+    version = "ad036e3b022afee47538709f52892312b8ea4cd2";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-bat";
-      rev = "2eea7b61ff07eab06173d4aebd452897ad5d7839";
+      rev = "ad036e3b022afee47538709f52892312b8ea4cd2";
       fetchSubmodules = false;
-      sha256 = "sha256-QXQJbaKx0znBlGGBnZV+ugih3G/vxkqOvp6SNjrmkoc=";
+      sha256 = "sha256-pZKAD/PYQZUJlBSgc79V4lGuujSdezMiOX3PSlNTH3A=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-brew = {
     pname = "fish-brew";
-    version = "bb3cce2061d4ba678f07f5b186843561451b4fef";
+    version = "74544e92c7272cef07ae3510c6fb53cdeab3b779";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-brew";
-      rev = "bb3cce2061d4ba678f07f5b186843561451b4fef";
+      rev = "74544e92c7272cef07ae3510c6fb53cdeab3b779";
       fetchSubmodules = false;
-      sha256 = "sha256-GMmHhc6JjCD4N5POM82Zy7eU5G3RnS/jFslvagETflk=";
+      sha256 = "sha256-ggayPqCAtPRLY03wjAJBK4Q5z9zxtXUxCe9gA1ar5ZI=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-cdutils = {
     pname = "fish-cdutils";
-    version = "d5693076ffd449e7b3006b8fb74ccebcf059741d";
+    version = "c1ce7a8425ea7f7d5cd20e86866cef4363c8eaca";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-cdutils";
-      rev = "d5693076ffd449e7b3006b8fb74ccebcf059741d";
+      rev = "c1ce7a8425ea7f7d5cd20e86866cef4363c8eaca";
       fetchSubmodules = false;
-      sha256 = "sha256-ttcWm0eBBq4OCRvUo4X4xHDXkOacNAz2hvGds4X9X24=";
+      sha256 = "sha256-MinDgrwbt2Dx4sqlRVAjeCyzo4ubeColLL5XV02LJ/o=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-copyutils = {
     pname = "fish-copyutils";
-    version = "17f2e7ffeb6cfb2276bb5bf11b9570bf1ea7f012";
+    version = "d75edad1e1fa60badeecb50d5830631ef1083ebb";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-copyutils";
-      rev = "17f2e7ffeb6cfb2276bb5bf11b9570bf1ea7f012";
+      rev = "d75edad1e1fa60badeecb50d5830631ef1083ebb";
       fetchSubmodules = false;
-      sha256 = "sha256-QZtCHCSXdrlGLRfCG4YnmqVKvRVJ3zsLkG2BP5C5h1Y=";
+      sha256 = "sha256-Jv8hY2Dm+j9eQ8WgFlreBAdAG1V/z76l4IfNO9Ys8HY=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-eza = {
     pname = "fish-eza";
-    version = "6435f526ee27d44c3afaec1c98f018f451e337c4";
+    version = "c813cd3efce277bdb39e61beaf9b8a63de031eb1";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-eza";
-      rev = "6435f526ee27d44c3afaec1c98f018f451e337c4";
+      rev = "c813cd3efce277bdb39e61beaf9b8a63de031eb1";
       fetchSubmodules = false;
-      sha256 = "sha256-vOjSeNzN71T4senuHxM3K/gla/xBR6E5HVF4i59EF9k=";
+      sha256 = "sha256-dMAAd7ybu0loSkTT210OmTDYiAjBcA3l3DkYys8fmjk=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-fd = {
     pname = "fish-fd";
-    version = "3499a740ff240c9e7737c178c9836f18e181e5d0";
+    version = "ed0e7475a7116b8c3370ecca32a47c53dca74d9e";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-fd";
-      rev = "3499a740ff240c9e7737c178c9836f18e181e5d0";
+      rev = "ed0e7475a7116b8c3370ecca32a47c53dca74d9e";
       fetchSubmodules = false;
-      sha256 = "sha256-FUcW7tPAJIdryhkvvEduzVLEvBmPpPN0I83nNwESiMA=";
+      sha256 = "sha256-CD9vd7zNtJgCUxeE+KbiujEPHWJYDOSRUdAhBswzuuk=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-flake = {
     pname = "fish-flake";
-    version = "cc6dee0bb014cda3064b899e8fc5c271c1b89a61";
+    version = "57282dd2f4b56839a07933dc1216d28b32dcc01f";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-flake";
-      rev = "cc6dee0bb014cda3064b899e8fc5c271c1b89a61";
+      rev = "57282dd2f4b56839a07933dc1216d28b32dcc01f";
       fetchSubmodules = false;
-      sha256 = "sha256-6YyHvFu356ZbC5Pir/VwttrN9jQoPdSFiteleOAG/0E=";
+      sha256 = "sha256-SKl8GGueps9nSK/QTM9CRPkiiTOYu0bqrVnPuQESlIg=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-peek = {
     pname = "fish-peek";
-    version = "d79aab971a80c25a1afbcecef78ee5e2370c0bff";
+    version = "e5aa714d27787913d1058b0f928c7efdc472dd07";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-peek";
-      rev = "d79aab971a80c25a1afbcecef78ee5e2370c0bff";
+      rev = "e5aa714d27787913d1058b0f928c7efdc472dd07";
       fetchSubmodules = false;
-      sha256 = "sha256-wqhpaSDiOzDD6rlsiihXkVIGAm54U7U75QbceqpSVOg=";
+      sha256 = "sha256-W00DNTmVfCifhYv9qm5NYQVmUOAYW7osIXaK89NDgR0=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-ripgrep = {
     pname = "fish-ripgrep";
-    version = "2ef34db88f46688695c7a1d2381aeeafcac3d3e4";
+    version = "693ac166c7376a83090286a8667c8ec5da3df98e";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-ripgrep";
-      rev = "2ef34db88f46688695c7a1d2381aeeafcac3d3e4";
+      rev = "693ac166c7376a83090286a8667c8ec5da3df98e";
       fetchSubmodules = false;
-      sha256 = "sha256-FXbcckeg4T2L0JZ3tXdKq1j1OIWoYA72YUi3r1NQby8=";
+      sha256 = "sha256-fpjDGz2QGflUy/83JyxomK5tkEyUyL1/CykyQc3WfMc=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
   fish-zoxide = {
     pname = "fish-zoxide";
-    version = "b24307385ddcde1221d14f9f59f4bb7e5a5099d8";
+    version = "622124f1904e6569f6c9a27203486cf149a6ee09";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "fish-zoxide";
-      rev = "b24307385ddcde1221d14f9f59f4bb7e5a5099d8";
+      rev = "622124f1904e6569f6c9a27203486cf149a6ee09";
       fetchSubmodules = false;
-      sha256 = "sha256-HkfeL4Uys7d0xDFCAnuocVSZ5S72EYwdEFv7dL33Nus=";
+      sha256 = "sha256-cxkKCMAM9XWGp6gDbeJ5cm8maJrHzeGWP621o0mTdlE=";
     };
-    date = "2026-12-04";
+    date = "2026-12-24";
   };
 }
